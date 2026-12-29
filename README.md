@@ -75,7 +75,3 @@ with Pipeline(model, delay=16, horizon=24, stride=12, overlap=True) as pipeline:
 ```
 
 其他模型可实现 size、encode(key, obs)、decode(key, token, old, delay, horizon)。decode 返回两条等长序列 (raw, processed)，old 是按当前观测对齐的 raw 列表。后台必须在返回前确保设备数据可读。相对动作需要重新锚定，现有适配器拒绝这种配置。
-
-## 发布前
-
-运行 CPU CI 和目标卡四组测试，记录完整依赖版本、硬件、显存峰值和误差。核实模型来源和使用条件，确认项目代码的授权与 Apache-2.0 选择。仅提交本目录源码和文档。详见 LICENSE 与 NOTICE。
