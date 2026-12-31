@@ -1,0 +1,6 @@
+PI05 Async • experimental source distribution
+pi05_async/split.py adapts the PI0.5 sampler in Hugging Face LeRobot,
+src/lerobot/policies/pi05/modeling_pi05.py (local revision 4aaff99).
+Copyright 2025 Physical Intelligence and The HuggingFace Inc. team.
+Apache License 2.0. Changes separate cache construction, ownership checks
+and action sampling. No model weights, datasets or tokenizers are bundled.

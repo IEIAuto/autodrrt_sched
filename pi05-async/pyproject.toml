@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi05-async"
+version = "0.2.0a1"
+requires-python = ">=3.10"
+description = "Two-stage PI0.5 inference with tick-aligned guided RTC"
+readme = "README.md"
+[project.scripts]
+pi05-async = "pi05_async.__main__:main"
+[tool.setuptools]
+packages = ["pi05_async"]
